@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langgraph
+faiss-cpu
+pypdf
+sentence-transformers
+wikipedia
+arxiv
+tavily-python
